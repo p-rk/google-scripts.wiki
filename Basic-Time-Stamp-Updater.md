@@ -5,7 +5,6 @@
   `var numRows = sheet.getLastRow() - 1; `
   `var dataRange = sheet.getRange(startRow, 1, numRows, 3) `
   `var data = dataRange.getValues();`
-  
   `for (i in data) {                                                                             `
     `var row = data[i];`
     `if(row[0] == "" && row[1] != ""){`
